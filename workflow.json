@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Creative Brief", "nodeCategory": "input"},
+    {"id": "marketing_coordinator", "type": "Agent", "label": "Marketing Coordinator", "nodeCategory": "agent"},
+    {"id": "seo_analyst", "type": "Agent", "label": "SEO Analyst Agent", "nodeCategory": "agent"},
+    {"id": "content_writer", "type": "Agent", "label": "Content Writer Agent", "nodeCategory": "agent"},
+    {"id": "graphics_generator", "type": "Agent", "label": "Graphics Generator Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Marketing Assets", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "marketing_coordinator"},
+    {"source": "marketing_coordinator", "target": "seo_analyst"},
+    {"source": "marketing_coordinator", "target": "content_writer"},
+    {"source": "marketing_coordinator", "target": "graphics_generator"},
+    {"source": "seo_analyst", "target": "output_node"},
+    {"source": "content_writer", "target": "output_node"},
+    {"source": "graphics_generator", "target": "output_node"}
+  ]
+}

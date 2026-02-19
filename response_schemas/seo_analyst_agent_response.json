@@ -1,0 +1,54 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "69973503ef9dbe291e155ca7",
+  "description": "Performs keyword research, analyzes search intent, identifies competitive gaps, and produces an SEO strategy (target keywords, meta descriptions, heading structure) for the content brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "keywords": [
+      {
+        "keyword": "string",
+        "volume": "string",
+        "difficulty": "string",
+        "intent": "string"
+      }
+    ],
+    "headingStructure": [
+      {
+        "level": "string",
+        "text": "string"
+      }
+    ],
+    "metaDescriptions": [
+      "string"
+    ],
+    "contentGaps": [
+      "string"
+    ],
+    "optimizationTarget": "number"
+  },
+  "example_response": {
+    "keywords": [
+      {
+        "keyword": "sample string",
+        "volume": "sample string",
+        "difficulty": "sample string",
+        "intent": "sample string"
+      }
+    ],
+    "headingStructure": [
+      {
+        "level": "sample string",
+        "text": "sample string"
+      }
+    ],
+    "metaDescriptions": [
+      "sample string"
+    ],
+    "contentGaps": [
+      "sample string"
+    ],
+    "optimizationTarget": 0
+  }
+}

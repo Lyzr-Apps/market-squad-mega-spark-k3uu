@@ -1,0 +1,98 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "69973531b1d5fbf72e33cfee",
+  "description": "Orchestrates the content production workflow \u2014 routes the brief to SEO and content sub-agents, combines SEO insights with written content, and delivers a unified content package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "blogPost": {
+      "title": "string",
+      "content": "string",
+      "wordCount": "number"
+    },
+    "socialPosts": [
+      {
+        "platform": "string",
+        "content": "string",
+        "characterCount": "number",
+        "hashtags": [
+          "string"
+        ]
+      }
+    ],
+    "seoReport": {
+      "keywords": [
+        {
+          "keyword": "string",
+          "volume": "string",
+          "difficulty": "string",
+          "intent": "string"
+        }
+      ],
+      "headingStructure": [
+        {
+          "level": "string",
+          "text": "string"
+        }
+      ],
+      "metaDescriptions": [
+        "string"
+      ],
+      "contentGaps": [
+        "string"
+      ],
+      "optimizationTarget": "number"
+    },
+    "seoMetadata": {
+      "titleTag": "string",
+      "metaDescription": "string",
+      "focusKeyword": "string"
+    }
+  },
+  "example_response": {
+    "blogPost": {
+      "title": "sample string",
+      "content": "sample string",
+      "wordCount": 0
+    },
+    "socialPosts": [
+      {
+        "platform": "sample string",
+        "content": "sample string",
+        "characterCount": 0,
+        "hashtags": [
+          "sample string"
+        ]
+      }
+    ],
+    "seoReport": {
+      "keywords": [
+        {
+          "keyword": "sample string",
+          "volume": "sample string",
+          "difficulty": "sample string",
+          "intent": "sample string"
+        }
+      ],
+      "headingStructure": [
+        {
+          "level": "sample string",
+          "text": "sample string"
+        }
+      ],
+      "metaDescriptions": [
+        "sample string"
+      ],
+      "contentGaps": [
+        "sample string"
+      ],
+      "optimizationTarget": 0
+    },
+    "seoMetadata": {
+      "titleTag": "sample string",
+      "metaDescription": "sample string",
+      "focusKeyword": "sample string"
+    }
+  }
+}

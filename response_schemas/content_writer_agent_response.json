@@ -1,0 +1,52 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "699735036193c0774e0bbb7a",
+  "description": "Writes SEO-optimized blog posts, articles, and social media copy using the SEO strategy provided, ensuring proper keyword density, engaging tone, and platform-appropriate formatting",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "blogPost": {
+      "title": "string",
+      "content": "string",
+      "wordCount": "number"
+    },
+    "socialPosts": [
+      {
+        "platform": "string",
+        "content": "string",
+        "characterCount": "number",
+        "hashtags": [
+          "string"
+        ]
+      }
+    ],
+    "seoMetadata": {
+      "titleTag": "string",
+      "metaDescription": "string",
+      "focusKeyword": "string"
+    }
+  },
+  "example_response": {
+    "blogPost": {
+      "title": "sample string",
+      "content": "sample string",
+      "wordCount": 0
+    },
+    "socialPosts": [
+      {
+        "platform": "sample string",
+        "content": "sample string",
+        "characterCount": 0,
+        "hashtags": [
+          "sample string"
+        ]
+      }
+    ],
+    "seoMetadata": {
+      "titleTag": "sample string",
+      "metaDescription": "sample string",
+      "focusKeyword": "sample string"
+    }
+  }
+}

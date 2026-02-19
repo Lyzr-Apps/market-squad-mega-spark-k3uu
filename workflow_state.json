@@ -1,0 +1,40 @@
+{
+  "agents": {
+    "marketing_coordinator": {
+      "agent_id": "69973531b1d5fbf72e33cfee",
+      "name": "Marketing Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        {"agent_id": "69973503ef9dbe291e155ca7", "name": "SEO Analyst Agent"},
+        {"agent_id": "699735036193c0774e0bbb7a", "name": "Content Writer Agent"}
+      ]
+    },
+    "seo_analyst": {
+      "agent_id": "69973503ef9dbe291e155ca7",
+      "name": "SEO Analyst Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "content_writer": {
+      "agent_id": "699735036193c0774e0bbb7a",
+      "name": "Content Writer Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "graphics_generator": {
+      "agent_id": "6997353108c71ee275255c9d",
+      "name": "Graphics Generator Agent",
+      "type": "independent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "has_image_output": true,
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview"
+      }
+    }
+  }
+}
